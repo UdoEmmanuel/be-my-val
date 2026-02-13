@@ -1,0 +1,89 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Page */
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: whitesmoke;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+/* MAIN WRAPPER */
+#wrapper {
+  width: 100%;
+  max-width: 700px;
+  min-height: 90vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 2vh;
+  padding: 4vh 2vw;
+}
+
+/* QUESTION */
+#question {
+  font-size: clamp(2rem, 6vw, 3.2rem);
+  color: #e94d58;
+  text-align: center;
+}
+
+/* GIF */
+#gif {
+  width: clamp(280px, 70vw, 480px);
+  height: auto;
+  cursor: zoom-in;
+  transition: transform 0.3s ease;
+}
+
+#gif:active {
+  transform: scale(1.2);
+}
+
+/* BUTTON GROUP */
+#btn-group {
+  margin-top: 4vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  gap: 4vw;
+}
+
+/* BUTTONS */
+button {
+  width: clamp(150px, 30vw, 220px);
+  height: clamp(55px, 8vh, 70px);
+  font-size: clamp(1.2rem, 3vw, 1.6rem);
+  border-radius: 40px;
+  border: 2px solid #e94d58;
+  cursor: pointer;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+  transition: all 0.2s ease;
+}
+
+/* YES */
+#yes-btn {
+  background: #e94d58;
+  color: white;
+}
+
+/* NO */
+#no-btn {
+  background: white;
+  color: #e94d58;
+  cursor: not-allowed;
+}
+
+/* 📱 MOBILE STACK */
+@media (max-width: 500px) {
+  #btn-group {
+    flex-direction: column;
+    gap: 3vh;
+  }
+}
